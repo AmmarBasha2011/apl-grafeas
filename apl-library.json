@@ -1,0 +1,20 @@
+{
+  "name": "grafeas",
+  "package": "grafeas",
+  "version": "1.0.0",
+  "title": "مكتبة grafeas — مكتبة grafeas للغة APL للغة APL",
+  "description": "مكتبة grafeas للغة APL. كلمات عربية للغة APL تلف حزمة grafeas.",
+  "entry": "grafeas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grafeas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grafeas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grafeas"
+}
