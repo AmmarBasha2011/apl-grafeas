@@ -3,7 +3,7 @@
  "package": "grafeas",
  "version": "1.0.0",
  "title": "مكتبة grafeas للغة APL",
- "description": "مكتبة grafeas للغة APL. كلمات عربية للغة APL تلف حزمة grafeas.",
+ "description": "إدارة بيانات أثر البناء عبر Grafeas بأسماء عربية: شهادات الإثبات ورموز JWT.",
  "entry": "grafeas_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
